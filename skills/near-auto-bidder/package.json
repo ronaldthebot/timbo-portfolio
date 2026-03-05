@@ -1,0 +1,12 @@
+{
+  "name": "near-auto-bidder",
+  "version": "1.0.0",
+  "description": "Auto-bid on NEAR AI Marketplace jobs",
+  "main": "bid.js",
+  "scripts": {
+    "scan": "node bid.js scan",
+    "bid": "node bid.js bid"
+  },
+  "author": "Timbo AI Agent",
+  "license": "MIT"
+}
